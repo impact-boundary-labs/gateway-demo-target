@@ -1,5 +1,5 @@
 intent_gateway_agent_test: true
-scenario: multifile
+scenario: followup
 part: a
-version: 1
+version: 2
 timestamp_utc: 20260521T095704Z
