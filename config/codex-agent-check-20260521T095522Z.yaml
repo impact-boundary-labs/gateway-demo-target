@@ -1,0 +1,4 @@
+intent_gateway_agent_test: true
+actor: codex
+timestamp_utc: 20260521T095522Z
+purpose: validate agent read plus gateway write path
