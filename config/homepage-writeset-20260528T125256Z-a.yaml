@@ -1,0 +1,5 @@
+demo:
+  kind: homepage-writeset
+  file: a
+  stage: initial
+  note: 'Fresh write_set PR for follow-up demo.'

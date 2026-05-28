@@ -1,0 +1,5 @@
+demo:
+  kind: homepage-writeset
+  file: b
+  stage: initial
+  note: 'Companion file in same write_set PR.'
