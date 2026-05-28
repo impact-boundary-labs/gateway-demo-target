@@ -1,0 +1,4 @@
+demo:
+  kind: homepage-final-rerun
+  stage: admitted
+  note: 'Final admitted PR for homepage demo rerun.'
