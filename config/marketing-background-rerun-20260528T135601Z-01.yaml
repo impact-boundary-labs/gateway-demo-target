@@ -1,0 +1,4 @@
+demo:
+  kind: marketing-background-rerun
+  file: 'config/marketing-background-rerun-20260528T135601Z-01.yaml'
+  note: 'Background PR for realistic homepage repo state.'
