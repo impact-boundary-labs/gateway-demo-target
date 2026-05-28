@@ -1,0 +1,4 @@
+demo:
+  kind: homepage-followup-seed
+  stage: initial
+  note: 'Fresh Gateway PR for follow-up demo.'
