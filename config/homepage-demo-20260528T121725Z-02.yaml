@@ -1,0 +1,4 @@
+demo:
+  kind: homepage-preview
+  slot: 2
+  note: 'Second real Gateway PR for homepage demo run.'
