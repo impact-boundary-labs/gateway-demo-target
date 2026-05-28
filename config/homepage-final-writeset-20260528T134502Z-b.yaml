@@ -1,0 +1,5 @@
+demo:
+  kind: homepage-final-writeset
+  file: b
+  stage: initial
+  note: 'Companion file for final follow-up.'
