@@ -1,0 +1,4 @@
+demo:
+  kind: marketing-background
+  slot: 2
+  note: 'Background PR 2 for realistic homepage repo state.'
