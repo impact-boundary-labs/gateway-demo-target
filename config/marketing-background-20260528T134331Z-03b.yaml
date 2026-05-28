@@ -1,0 +1,4 @@
+demo:
+  kind: marketing-background
+  slot: 3b
+  note: 'Background write_set PR B.'
