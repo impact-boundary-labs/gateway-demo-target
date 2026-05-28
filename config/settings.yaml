@@ -4,3 +4,4 @@ preview_settings:
   review_required: true
   source: gateway
   scenario: corrected-intent-admitted
+  reviewer_note: missing-field-added
