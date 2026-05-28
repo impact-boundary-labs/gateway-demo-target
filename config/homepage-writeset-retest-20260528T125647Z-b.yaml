@@ -1,0 +1,5 @@
+demo:
+  kind: homepage-writeset-retest
+  file: b
+  stage: initial
+  note: 'Companion file for follow-up retest.'
