@@ -1,0 +1,4 @@
+demo:
+  kind: marketing-background
+  slot: 4a
+  note: 'Background write_set PR A second pair.'
