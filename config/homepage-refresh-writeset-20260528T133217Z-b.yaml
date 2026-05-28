@@ -3,3 +3,4 @@ demo:
   file: b
   stage: initial
   note: 'Companion file for same-PR follow-up.'
+  evidence: refreshed
