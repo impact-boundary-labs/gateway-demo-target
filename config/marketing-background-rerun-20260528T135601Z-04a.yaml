@@ -1,0 +1,4 @@
+demo:
+  kind: marketing-background-rerun
+  file: a
+  note: 'Background write_set file A.'
