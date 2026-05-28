@@ -1,0 +1,4 @@
+demo:
+  kind: homepage-refresh
+  stage: admitted
+  note: 'Fresh single-file PR for homepage demo.'
