@@ -1,0 +1,6 @@
+demo:
+  kind: homepage-final-rerun-writeset
+  file: b
+  stage: initial
+  note: 'Companion file for final follow-up rerun.'
+  evidence: refreshed
